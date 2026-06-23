@@ -1,0 +1,147 @@
+@font-face {
+  font-family: satoshiBold;
+  src: url(/font/satoshi-bold.otf);
+}
+@font-face {
+  font-family: satoshi;
+  src: url(/font/Satoshi-Regular.otf);
+}
+@font-face {
+  font-family: inter;
+  src: url(/font/inter-regular.ttf);
+}
+
+.landingPageContainer{
+  height: 100vh;
+  width: 100vw;
+  background-image: url("/public/background.png");
+  background-repeat: no-repeat;
+  background-size: cover;
+  color: white;
+}
+
+.landingPageContainer nav{
+  width: 100%;
+  height: 15%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 4rem;
+}
+.landingPageContainer nav .navHeader {
+  font-family: satoshiBold;
+  font-size: 1.4rem;
+}
+.landingPageContainer nav .navHeader h2 span{
+  color: #5C46B1;
+}
+
+.landingPageContainer nav .navlist{
+  font-size: 0.85rem;
+  font-weight: 500;
+  letter-spacing: 0.2px;
+  font-family: inter;
+  display: flex;
+  gap: 2.3rem;
+  align-items: center;
+}
+.landingPageContainer nav .navlist a{
+  text-decoration: none;
+  color: white;
+  opacity: 0.7;
+}
+.landingPageContainer nav .navlist button{
+  padding: 0.6rem 1.3rem;
+  background-color: #412FB7;
+  color: white;
+  border: none;
+  border-radius: 5px;
+
+}
+.landingMainContainer{
+  width: 100%;
+  height: 85%;
+  display: flex;
+  padding: 0 4rem;
+  align-items: center;
+  justify-content: space-between;
+
+}
+.landingMainContainer .content{
+  width: 45%;
+  height: 100%;
+  /* background-color: aqua; */
+  padding: 5rem 0 2rem 0;
+  font-family: satoshi;
+  
+}
+.landingMainContainer .content .note{
+  
+  display: inline-block;
+  padding: 0 1.9rem;
+  border-radius: 24px;
+  background: rgba(92, 70, 177, 0.15);
+  border: 1px solid rgba(92, 70, 177, 0.4);
+  
+}
+.landingMainContainer .content .note h5{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 0.8rem;
+  letter-spacing: 0.9px;
+}
+.landingMainContainer .content h1{
+  margin: 2rem 0 1.8rem 0;
+  font-size: 4.5rem;
+  width: 89%;
+  font-family: satoshiBold;
+  line-height: 1.2;
+  
+}
+.landingMainContainer .content p{
+  font-size: 1.2rem;
+  max-width: 600px;
+  opacity: 0.7;
+  line-height: 1.6;
+}
+.landingMainContainer .content .btnn{
+  margin: 2rem 0 2rem 0;
+  display: flex;
+  justify-content: start;
+  align-items: center;
+  gap: 2rem;
+}
+.landingMainContainer .content .btnn .btn{
+  padding: 1rem 2rem 1rem 2rem;
+  border-radius: 12px;
+  font-size: 1rem;
+  color: white;
+  font-family: satoshiBold;
+  text-decoration: none;
+}
+.landingMainContainer .content .btnn .getStarted{
+  background-color: #4E38C9;
+  border: none;
+}
+.landingMainContainer .content .btnn .HowItWorks{
+  background-color: transparent;
+  border: 1px solid white;
+}
+
+.landingMainContainer .image{
+  width: 55%;
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+  padding-top: 1rem;
+}
+.landingMainContainer .image img{
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+    transform: scale(1.3);
+   
+}

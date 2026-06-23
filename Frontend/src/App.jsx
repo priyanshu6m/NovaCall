@@ -1,0 +1,24 @@
+import { useState } from 'react'
+import { Route, BrowserRouter as Router, Routes } from 'react-router-dom'
+import LandingPage from './pages/LandingPage'
+
+import './App.css'
+import Authentication from './pages/Authentication'
+
+
+function App() {
+  const [count, setCount] = useState(0)
+
+  return (
+    <>
+      <Router>
+        <Routes>
+          <Route path='/' element={<LandingPage />} />
+          <Route path='/auth' element={<Authentication />} />
+        </Routes>
+      </Router>
+    </>
+  )
+}
+
+export default App
